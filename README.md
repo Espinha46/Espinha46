@@ -22,6 +22,7 @@
 
 - 🧩 **[angular-vagas](https://github.com/Espinha46/angular-vagas)** — Projeto em Angular
 - 🐷 **[projeto-cofrinho-java](https://github.com/Espinha46/projeto-cofrinho-java-)** — Cofrinho virtual com conversão de moedas, feito em Java
+- 🎮 **[portfolio-projetos](https://github.com/Espinha46/portfolio-projetos)** — Calculadora, jogo de adivinhar número, contador de pessoas e controle financeiro em JavaScript, mais um jogo em Python. Dá pra testar tudo online pelo README
 - 🌐 **[fds.uninter](https://github.com/Espinha46/fds.uninter)** — Site desenvolvido em HTML para a disciplina de Fundamentos de Desenvolvimento de Sistemas
 
 > Também colaboro em projetos com colegas de curso (jogos, análise de dados) — confira nos repositórios com fork 🍴

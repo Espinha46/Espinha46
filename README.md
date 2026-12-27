@@ -8,6 +8,11 @@
   <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-SP-30363d?style=for-the-badge" alt="São Paulo">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/jose-oliveira-espinha-0681a2b1"><img src="https://img.shields.io/badge/LinkedIn-Fale%20comigo-0A66C2?style=for-the-badge" alt="LinkedIn de José Espinha"></a>
+  <a href="mailto:joseespinha87@gmail.com"><img src="https://img.shields.io/badge/E--mail-joseespinha87%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail: joseespinha87@gmail.com"></a>
+</p>
+
 ## 👋 Sobre mim
 
 Estudo **Sistemas de Informação** na UNINTER e procuro meu primeiro estágio em **desenvolvimento web e mobile**.

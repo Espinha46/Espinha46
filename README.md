@@ -1,43 +1,40 @@
-# Olá, eu sou o José 👋
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Espinha46/Espinha46/main/banner.svg" alt="José Espinha · Sistemas de Informação · Desenvolvimento Web e Mobile" width="100%">
+</p>
 
-🎓 Estudante de **Bacharelado em Sistemas de Informação** pela UNINTER
+<p align="center">
+  <img src="https://img.shields.io/badge/UNINTER-Sistemas%20de%20Informa%C3%A7%C3%A3o-1f6feb?style=for-the-badge" alt="UNINTER">
+  <img src="https://img.shields.io/badge/Busco-Est%C3%A1gio%20Web%20e%20Mobile-238636?style=for-the-badge" alt="Busco estágio">
+  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-SP-30363d?style=for-the-badge" alt="São Paulo">
+</p>
 
-🚀 Em busca da minha primeira oportunidade na área de TI, com foco em **desenvolvimento web e mobile** (estágio)
+## 👋 Sobre mim
 
-🧪 Atualmente aprofundando conhecimentos em **Teste de Software**
+Estudo **Sistemas de Informação** na UNINTER e procuro meu primeiro estágio em **desenvolvimento web e mobile**.
 
 Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de lá a paciência, a atenção e o costume de resolver problema com o carro andando.
 
-🛠️ Também faço sites, apps e planilhas pra vizinhos e amigos, com problema de verdade pra resolver.
+- 🧪 Estudando agora: **Teste de Software**
+- 🛠️ Faço sites, apps e planilhas pra vizinhos e amigos
+- 💬 Aberto a conversar sobre TI, programação e estágio
 
----
+## 💻 Tecnologias e ferramentas
 
-### 💻 Tecnologias e ferramentas
+<p>
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,angular,git,github" alt="Java, Python, JavaScript, HTML5, Angular, Git e GitHub">
+</p>
 
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![pandas](https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
----
+## 📌 Projetos em destaque
 
-### 📌 Projetos em destaque
+| Projeto | O que é | Tecnologia |
+|---|---|---|
+| 📊 [**data-pilot**](https://github.com/Espinha46/data-pilot) | Painel de vendas com chat em português: o Python faz a conta e a IA só explica. Desafio da DIO, com dados fictícios | Python, Streamlit |
+| 🧩 [**angular-vagas**](https://github.com/Espinha46/angular-vagas) | Projeto em Angular | Angular |
+| 🐷 [**projeto-cofrinho-java**](https://github.com/Espinha46/projeto-cofrinho-java-) | Cofrinho virtual com conversão de moedas | Java |
+| 🎮 [**portfolio-projetos**](https://github.com/Espinha46/portfolio-projetos) | Calculadora, jogos, contador de pessoas e controle financeiro, pra testar online | JavaScript, Python |
+| 🌐 [**fds.uninter**](https://github.com/Espinha46/fds.uninter) | Site da disciplina de Fundamentos de Desenvolvimento de Sistemas | HTML |
 
-- 📊 **[data-pilot](https://github.com/Espinha46/data-pilot)** — Painel de vendas em Streamlit com chat em português: o Python faz a conta e a IA só explica. Desafio da DIO, com dados fictícios
-- 🧩 **[angular-vagas](https://github.com/Espinha46/angular-vagas)** — Projeto em Angular
-- 🐷 **[projeto-cofrinho-java](https://github.com/Espinha46/projeto-cofrinho-java-)** — Cofrinho virtual com conversão de moedas, feito em Java
-- 🎮 **[portfolio-projetos](https://github.com/Espinha46/portfolio-projetos)** — Calculadora, jogo de adivinhar número, contador de pessoas e controle financeiro em JavaScript, mais um jogo em Python. Dá pra testar tudo online pelo README
-- 🌐 **[fds.uninter](https://github.com/Espinha46/fds.uninter)** — Site desenvolvido em HTML para a disciplina de Fundamentos de Desenvolvimento de Sistemas
-
-> Também colaboro em projetos com colegas de curso (jogos, análise de dados) — confira nos repositórios com fork 🍴
-
----
-
-### 📫 Vamos conversar?
-
-Estou aberto a trocar ideias sobre TI, programação e oportunidades de estágio.
-
-- 📍 São Paulo, SP
+> Também colaboro em projetos com colegas de curso (jogos, análise de dados). Estão nos repositórios com fork 🍴

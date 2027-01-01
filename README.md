@@ -19,18 +19,22 @@ Estudo **Sistemas de Informação** na UNINTER e procuro meu primeiro estágio e
 
 Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de lá a paciência, a atenção e o costume de resolver problema com o carro andando.
 
+Também estou começando como freelancer: faço site, landing page, cardápio digital e planilha pra pequeno negócio, do tipo que recebe o pedido direto no WhatsApp.
+
 - 🧪 Estudando agora: **Teste de Software**
-- 🛠️ Faço sites, apps e planilhas pra vizinhos e amigos
-- 💬 Aberto a conversar sobre TI, programação e estágio
+- 🚀 Todos os projetos abrem no navegador: [**portfolio-projetos**](https://github.com/Espinha46/portfolio-projetos)
+- 💬 Aberto a conversar sobre TI, programação, estágio e freela
 
 ## 💻 Tecnologias e ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,js,html,angular,git,github" alt="Java, Python, JavaScript, HTML5, Angular, Git e GitHub">
+  <img src="https://skillicons.dev/icons?i=java,py,js,html,css,angular,git,github" alt="Java, Python, JavaScript, HTML5, CSS, Angular, Git e GitHub">
 </p>
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Google Planilhas](https://img.shields.io/badge/Google%20Planilhas-34A853?style=flat-square&logo=googlesheets&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 ## 📌 Projetos em destaque
 
@@ -44,7 +48,7 @@ Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de
 | 📊 [**data-pilot**](https://github.com/Espinha46/data-pilot) | Painel de vendas com chat em português: o Python faz a conta e a IA só explica. Desafio da DIO, com dados fictícios | Python, Streamlit |
 | 🧩 [**angular-vagas**](https://github.com/Espinha46/angular-vagas) | Projeto em Angular | Angular |
 | 🐷 [**projeto-cofrinho-java**](https://github.com/Espinha46/projeto-cofrinho-java-) | Cofrinho virtual com conversão de moedas | Java |
-| 🎮 [**portfolio-projetos**](https://github.com/Espinha46/portfolio-projetos) | Calculadora, jogos, contador de pessoas e controle financeiro, pra testar online | JavaScript, Python |
+| 🎮 [**portfolio-projetos**](https://github.com/Espinha46/portfolio-projetos) | Onde ficam os sites e a planilha acima, mais calculadora, jogos, contador de pessoas e controle financeiro, tudo pra testar online | JavaScript, Python |
 | 🌐 [**fds.uninter**](https://github.com/Espinha46/fds.uninter) | Site da disciplina de Fundamentos de Desenvolvimento de Sistemas | HTML |
 
 > Também colaboro em projetos com colegas de curso (jogos, análise de dados). Estão nos repositórios com fork 🍴

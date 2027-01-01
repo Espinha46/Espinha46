@@ -36,6 +36,7 @@ Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de
 
 | Projeto | O que é | Tecnologia |
 |---|---|---|
+| 🪚 [**Site de móveis planejados**](https://espinha46.github.io/portfolio-projetos/site-modelo-moveis/) | Site modelo de uma marcenaria fictícia: galeria com filtro por ambiente e orçamento que abre pronto no WhatsApp | HTML, CSS, JavaScript |
 | 📊 [**data-pilot**](https://github.com/Espinha46/data-pilot) | Painel de vendas com chat em português: o Python faz a conta e a IA só explica. Desafio da DIO, com dados fictícios | Python, Streamlit |
 | 🧩 [**angular-vagas**](https://github.com/Espinha46/angular-vagas) | Projeto em Angular | Angular |
 | 🐷 [**projeto-cofrinho-java**](https://github.com/Espinha46/projeto-cofrinho-java-) | Cofrinho virtual com conversão de moedas | Java |

@@ -36,6 +36,10 @@ Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de
 
 | Projeto | O que é | Tecnologia |
 |---|---|---|
+| 🔥 [**Ipê Gás e Água**](https://espinha46.github.io/portfolio-projetos/landing-gas-agua/) | Landing page de distribuidora de gás fictícia: pedido com total na hora, consulta de bairro com taxa e botões fixos de ligar e WhatsApp | HTML, CSS, JavaScript |
+| 📦 [**Planilha de estoque e vendas**](https://espinha46.github.io/portfolio-projetos/planilha-estoque-vendas/) | Lucro por venda já tirando a entrega, resumo do dia e do mês e alerta de estoque baixo, com página de demonstração | Excel / Google Planilhas, JavaScript |
+| 💇 [**Salão com agendamento**](https://espinha46.github.io/portfolio-projetos/site-agendamento/) | Site de salão fictício: serviço, profissional, dia e horário livre, e o agendamento chega pronto no WhatsApp | HTML, CSS, JavaScript |
+| 🍔 [**Cardápio digital**](https://espinha46.github.io/portfolio-projetos/cardapio-digital/) | Cardápio de lanchonete fictícia pro celular: abas, carrinho, entrega ou retirada e pedido pelo WhatsApp | HTML, CSS, JavaScript |
 | 🪚 [**Site de móveis planejados**](https://espinha46.github.io/portfolio-projetos/site-modelo-moveis/) | Site modelo de uma marcenaria fictícia: galeria com filtro por ambiente e orçamento que abre pronto no WhatsApp | HTML, CSS, JavaScript |
 | 📊 [**data-pilot**](https://github.com/Espinha46/data-pilot) | Painel de vendas com chat em português: o Python faz a conta e a IA só explica. Desafio da DIO, com dados fictícios | Python, Streamlit |
 | 🧩 [**angular-vagas**](https://github.com/Espinha46/angular-vagas) | Projeto em Angular | Angular |

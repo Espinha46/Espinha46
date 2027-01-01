@@ -17,7 +17,7 @@
 
 Estudo **Sistemas de Informação** na UNINTER e procuro meu primeiro estágio em **desenvolvimento web e mobile**.
 
-Antes do código veio o volante: são 12 anos como motorista de ônibus. Levo de lá a paciência, a atenção e o costume de resolver problema com o carro andando.
+Comecei na prática em 2022, fazendo site, planilha e app pros vizinhos e colegas. Foi assim que peguei gosto por resolver problema de verdade com código.
 
 Também estou começando como freelancer: faço site, landing page, cardápio digital e planilha pra pequeno negócio, do tipo que recebe o pedido direto no WhatsApp.
 

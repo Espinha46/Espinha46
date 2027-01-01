@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Espinha46/Espinha46/main/banner.svg" alt="José Espinha · Sistemas de Informação · Desenvolvimento Web e Mobile" width="100%">
+  <img src="https://raw.githubusercontent.com/Espinha46/Espinha46/main/banner-notebook.svg" alt="José Espinha · Sistemas de Informação · Desenvolvimento Web e Mobile" width="100%">
 </p>
 
 <p align="center">
